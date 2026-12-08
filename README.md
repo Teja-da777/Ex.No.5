@@ -2,7 +2,7 @@
 
 # EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
 
-#3 Name: THEJESWARAN M
+## Name: THEJESWARAN M
 ## Register Number: 212223240168
 
 # Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
